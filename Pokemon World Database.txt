@@ -1,0 +1,258 @@
+Pokemon World Database
+
+About:
+The Pokémon world consists of creatures known as Pokémon. Trainers catch, train, and battle Pokémon while exploring different regions. Pokémon possess unique abilities, types, evolutions, and characteristics.
+
+Pokemon: Pikachu
+
+Type:
+Electric
+
+Category:
+Mouse Pokémon
+
+Height:
+0.4 m
+
+Weight:
+6.0 kg
+
+Ability:
+Static
+
+Hidden Ability:
+Lightning Rod
+
+Evolution:
+Pichu → Pikachu → Raichu
+
+Region:
+Kanto
+
+Description:
+Pikachu stores electricity in its cheeks and releases powerful electric attacks when threatened.
+
+Moves:
+Thunderbolt
+Quick Attack
+Iron Tail
+Electro Ball
+
+---
+
+Pokemon: Charizard
+
+Type:
+Fire / Flying
+
+Category:
+Flame Pokémon
+
+Height:
+1.7 m
+
+Weight:
+90.5 kg
+
+Ability:
+Blaze
+
+Hidden Ability:
+Solar Power
+
+Evolution:
+Charmander → Charmeleon → Charizard
+
+Region:
+Kanto
+
+Description:
+Charizard flies through the sky in search of powerful opponents and can melt rocks with its intense flames.
+
+Moves:
+Flamethrower
+Fire Blast
+Dragon Claw
+Air Slash
+
+---
+
+Pokemon: Bulbasaur
+
+Type:
+Grass / Poison
+
+Category:
+Seed Pokémon
+
+Height:
+0.7 m
+
+Weight:
+6.9 kg
+
+Ability:
+Overgrow
+
+Hidden Ability:
+Chlorophyll
+
+Evolution:
+Bulbasaur → Ivysaur → Venusaur
+
+Region:
+Kanto
+
+Description:
+Bulbasaur carries a seed on its back that grows larger as it gains experience.
+
+Moves:
+Vine Whip
+Razor Leaf
+Solar Beam
+Sleep Powder
+
+---
+
+Pokemon: Squirtle
+
+Type:
+Water
+
+Category:
+Tiny Turtle Pokémon
+
+Height:
+0.5 m
+
+Weight:
+9.0 kg
+
+Ability:
+Torrent
+
+Hidden Ability:
+Rain Dish
+
+Evolution:
+Squirtle → Wartortle → Blastoise
+
+Region:
+Kanto
+
+Description:
+Squirtle's shell is not merely used for protection. Its shape helps reduce water resistance while swimming.
+
+Moves:
+Water Gun
+Bubble
+Hydro Pump
+Aqua Tail
+
+---
+
+Pokemon: Jigglypuff
+
+Type:
+Normal / Fairy
+
+Category:
+Balloon Pokémon
+
+Height:
+0.5 m
+
+Weight:
+5.5 kg
+
+Ability:
+Cute Charm
+
+Hidden Ability:
+Friend Guard
+
+Evolution:
+Igglybuff → Jigglypuff → Wigglytuff
+
+Region:
+Kanto
+
+Description:
+Jigglypuff sings soothing melodies that put listeners to sleep.
+
+Moves:
+Sing
+Pound
+Hyper Voice
+Double Slap
+
+---
+
+Pokemon: Gengar
+
+Type:
+Ghost / Poison
+
+Category:
+Shadow Pokémon
+
+Height:
+1.5 m
+
+Weight:
+40.5 kg
+
+Ability:
+Cursed Body
+
+Evolution:
+Gastly → Haunter → Gengar
+
+Region:
+Kanto
+
+Description:
+Gengar hides in shadows and enjoys frightening people.
+
+Moves:
+Shadow Ball
+Dark Pulse
+Hypnosis
+Dream Eater
+
+---
+
+Pokemon: Dragonite
+
+Type:
+Dragon / Flying
+
+Category:
+Dragon Pokémon
+
+Height:
+2.2 m
+
+Weight:
+210.0 kg
+
+Ability:
+Inner Focus
+
+Hidden Ability:
+Multiscale
+
+Evolution:
+Dratini → Dragonair → Dragonite
+
+Region:
+Kanto
+
+Description:
+Dragonite is known for its kindness and ability to circle the globe in a short time.
+
+Moves:
+Dragon Claw
+Hurricane
+Thunder Punch
+Hyper Beam
